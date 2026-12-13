@@ -68,6 +68,21 @@ The chip consists of the following functional blocks:
 
 ---
 
+
+
+<h2 align="center">🖥️ Final Chip Layout</h2>
+
+<p align="center">
+  <img src="final_layout.jpeg" alt="Final Chip Layout" width="700">
+</p>
+
+<p align="center">
+  <i>Final GDSII layout of the Programmable Low-Power Sensor Monitoring Chip.</i>
+</p>
+
+---
+
+
 ## 🔄 Working Principle
 
 The chip accepts an 8-bit digital input through the `data_in` bus.
