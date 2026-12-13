@@ -1,0 +1,9 @@
+2026-12-04 13:58:43 +0530: Starting running SCL C1D Klayout LVS runset on sensor_monitor_lp.gds with top cell sensor_monitor_lp
+2026-12-04 13:58:43 +0530: deep mode is enabled.
+2026-12-04 13:58:43 +0530: Netlist file: sensor_monitor_lp.cdl
+2026-12-04 13:58:43 +0530: Extracted netlist file: sensor_monitor_lp_extracted.cir
+2026-12-04 13:58:43 +0530: Final report: sensor_monitor_lp.lvsdb
+2026-12-04 14:00:25 +0530: LVS Total Run time 101.869613 seconds
+2026-12-04 14:00:25 +0530: ==========================================
+2026-12-04 14:00:25 +0530: INFO : Congratulations! Netlists match.
+2026-12-04 14:00:25 +0530: ==========================================

@@ -1,0 +1,32 @@
+================================================================================
+Parasitic Electrical Report - sensor_monitor_lp
+================================================================================
+Extractor : OpenRCX (OpenROAD 41a51eaf)
+RCX Model : scl_c1d.rcx.lib (ext_model_index 0)
+Input DEF : sensor_monitor_lp_rt.def (177 nets, 2094 wires extracted)
+SPEF File : sensor_monitor_lp_rt.spef (16,251 lines, IEEE 1481-1999)
+
+Technology Layer Electrical Parameters (tech_c1d.lef):
+  - metal1 : RPERSQ = 0.05 ohm/sq
+             CPERSQDIST = 2.7e-5 pF/um^2
+             EDGECAPACITANCE = 1.0e-4 pF/um
+  - metal2 : RPERSQ = 0.03 ohm/sq
+             CPERSQDIST = 1.56e-5 pF/um^2
+             EDGECAPACITANCE = 1.0e-4 pF/um
+  - VIA12  : RESISTANCE = 0.17 ohm
+
+Routing Summary (07_routing.log):
+  - Total wire length  : 93,562 um (metal1: 36,476 um, metal2: 57,086 um)
+  - Total via1 count   : 1,100
+  - DRT violations     : 0
+
+Extracted SPEF Parasitic Summary (08_rcx.log & sensor_monitor_lp_rt.spef):
+  - Coupling threshold : 0.1000 fF (below threshold grounded)
+  - Max merge R        : 50.0 ohm
+  - Nets extracted     : 177 nets (159 *D_NET signal entries in SPEF)
+  - RC segments / *RES : 565
+  - Grounded caps      : 724
+  - Coupling caps      : 1,326
+  - Net capacitance    : Total = 0.1581 pF | Min = 0.000005 pF | Max = 0.010267 pF
+  - Segment resistance : Total = 187.00 ohm | Min = 0.0000 ohm  | Max = 1.3600 ohm
+================================================================================

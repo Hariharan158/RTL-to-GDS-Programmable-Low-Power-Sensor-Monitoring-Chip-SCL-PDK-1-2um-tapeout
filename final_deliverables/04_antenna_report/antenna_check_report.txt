@@ -1,0 +1,25 @@
+================================================================================
+Antenna Check-in Report - sensor_monitor_lp (OS0205)
+================================================================================
+PDK       : Open_Source_SCL_1.2micron_PDK_digital (sclc1d / digital_c1d)
+Design    : sensor_monitor_lp (Core) / OS0205 (3mm x 3mm 28-pad Chip)
+Status    : NOT RUN / NOT DEFINED IN PDK
+
+Evidence Observed:
+1. Technology LEF (sensor_monitor_lp/drc_lvs/tech_c1d.lef):
+   Header explicitly states:
+     # Options:   [ ] Antenna
+     #            [x] Geometry
+     #            [x] Technology
+   No ANTENNADIFFAREA, ANTENNAGATEAREA, or antenna ratio rules are defined
+   in tech_c1d.lef or core_c1d.lef.
+2. DRC Rule Deck (c1d_drc.drc):
+   Contains 72 topological DRC rule categories; no antenna rule category is
+   present in sensor_monitor_lp_drc.lyrdb or sensor_monitor_lp_chip_drc.lyrdb.
+3. OpenROAD Routing (src/routing_c1d.tcl):
+   check_antennas was not invoked because no LEF antenna rules exist in C1D.
+
+Note: Detailed routing (07_routing.log) completed with 0 DRT violations,
+      93,562 um total wirelength (metal1: 36,476 um, metal2: 57,086 um), and
+      1,100 via1 vias.
+================================================================================

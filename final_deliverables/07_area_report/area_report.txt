@@ -1,0 +1,23 @@
+================================================================================
+Area Report - sensor_monitor_lp (Core) / OS0205 (3mm x 3mm Chip)
+================================================================================
+PDK : Open_Source_SCL_1.2micron_PDK_digital (sclc1d / digital_c1d)
+
+1. Synthesis Gate & Cell Breakdown (01_synthesis.log):
+   - Total cells              : 135
+     DFCL11 : 26   NOR200 : 21   ADNR01 : 16   MX2101 : 16   INVR01 : 14
+     ORND01 :  9   NOR300 :  7   OR2101 :  7   NND300 :  6   AND201 :  4
+     OR4101 :  4   ADOR16 :  2   AND401 :  2   AND301 :  1
+   - Yosys normalized area    : 415.73
+
+2. Physical Design Core Area (OpenROAD Stage Reports):
+   - Core DIE_AREA            : 1800 um x 1800 um (3.24 mm^2)
+   - Core CORE_AREA           : 100 100 1700 1700 (1600 um x 1600 um)
+   - Floorplan / PDN / Place  : 255,100 um^2 (11% utilization, pre-CTS/filler)
+   - Post-CTS / Post-Routing  : 1,246,720 um^2 (52% utilization, 10,625 components)
+
+3. Full Tapeout Chip Area (padframe/build_chip.py, Top Cell: OS0205):
+   - Chip Die Size            : 3000 um x 3000 um (9.00 mm^2)
+   - Package                  : CoB 28 Pin (PAD_FRAME_3mmx3mm, 24 I/O + 4 VDD/VSS)
+   - Silicon ID Block         : OS0205 (270 um x 60 um) at (1800.0, 420.0)
+================================================================================

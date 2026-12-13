@@ -1,0 +1,8 @@
+VCD info: dumpfile sensor_monitor_lp.vcd opened for output.
+PASS [in_range_100] t=285000: high=0 low=0
+PASS [over_high_220] t=385000: high=1 low=0
+PASS [under_low_20] t=485000: high=0 low=1
+PASS [low_power_idle] t=535000: high=0 low=0
+PASS [boundary_200] t=635000: high=0 low=0
+PASS [reprog_high_150] t=735000: high=1 low=0
+ALL TESTS PASSED

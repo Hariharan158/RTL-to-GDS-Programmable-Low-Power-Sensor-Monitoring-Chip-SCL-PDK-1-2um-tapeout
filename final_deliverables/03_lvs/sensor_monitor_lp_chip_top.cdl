@@ -1,0 +1,37 @@
+.SUBCKT OS0205 PAD1 PAD2 PAD3 PAD4 PAD5 PAD6 PAD7 PAD8 PAD9 PAD10 PAD11 PAD12 PAD13 PAD14 PAD15 PAD16 PAD17 PAD18 PAD19 PAD20 PAD21 PAD22 PAD23 PAD24 VDD VSS
+* Exact SCL PAD_FRAME_3mmx3mm (28 pads: 24 I/O + 4 fixed power pads)
+* Bottom (left-to-right): PAD1..PAD7
+x_p1  VSS PAD1  d7_c        VDD IPAD00
+x_p2  VSS PAD2  d5_c        VDD IPAD00
+x_p3  VSS PAD3  d1_c        VDD IPAD00
+x_p4  VSS PAD4  nc_p4       VDD IPAD00
+x_p5  VSS PAD5  VDD             AIPAD00
+x_p6  VSS PAD6  nc_p6       VDD IPAD00
+x_p7  VSS PAD7  VDD             AIPAD00
+* Right (bottom-to-top): PAD8, PAD9, VSS, PAD10, VDD, PAD11, PAD12
+x_p8  VSS PAD8  nc_p8       VDD IPAD00
+x_p9  VSS PAD9  VDD             AIPAD00
+x_rvss VSS VDD                  PVSS01
+x_p10 VSS PAD10 VDD             AIPAD00
+x_rvdd VDD VSS                  PVDD01
+x_p11 VSS PAD11 VDD             AIPAD00
+x_p12 VSS PAD12 nc_p12      VDD IPAD00
+* Top (right-to-left): PAD13..PAD19
+x_p13 VSS PAD13 VDD             AIPAD00
+x_p14 VSS PAD14 nc_p14      VDD IPAD00
+x_p15 VSS PAD15 load_high_c VDD IPAD00
+x_p16 VSS PAD16 rst_n_c     VDD IPAD00
+x_p17 VSS PAD17 load_low_c  VDD IPAD00
+x_p18 VSS PAD18 en_c        VDD IPAD00
+x_p19 VSS PAD19 clk_c       VDD IPAD00
+* Left (top-to-bottom): PAD20, PAD21, VSS, PAD22, VDD, PAD23, PAD24
+x_p20 VSS PAD20 d2_c        VDD IPAD00
+x_p21 VSS PAD21 d0_c        VDD IPAD00
+x_lvss VSS VDD                  PVSS01
+x_p22 VSS PAD22 d3_c        VDD IPAD00
+x_lvdd VDD VSS                  PVDD01
+x_p23 VSS PAD23 d4_c        VDD IPAD00
+x_p24 VSS PAD24 d6_c        VDD IPAD00
+* Core instance (PAD10 = high_alert, PAD9 = low_alert)
+xcore VDD VSS clk_c en_c PAD10 load_high_c load_low_c PAD9 rst_n_c d0_c d1_c d2_c d3_c d4_c d5_c d6_c d7_c SENSOR_MONITOR_LP
+.ENDS OS0205
